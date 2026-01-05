@@ -1,0 +1,7 @@
+build/
+recver/recv
+recver/run
+recver/send
+recver/server_storage/
+.gilma
+*.o

@@ -1,0 +1,1 @@
+g++ send.cpp -o send -lssl -lcrypto  && ./send 
